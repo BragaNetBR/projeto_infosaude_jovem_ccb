@@ -863,7 +863,7 @@ const galeria = [
   },
   {
     arquivo: "img/galeria/foto-27.jpg",
-    legenda: "Gustavo Adorno e Maria do Carmo Ferreira Ambrósio, representantes do projeto Infosaúde Jovem CCB, com o crachá da Mostra Nacional e a placa de reconhecimento do Fortalece PSE.",
+    legenda: "Gustavo Adorno e Prof⁰ Maria do Carmo, representantes do projeto Infosaúde Jovem CCB, com o crachá da Mostra Nacional e a placa de reconhecimento do Fortalece PSE.",
     categoria: "Premiação",
     data: "2026-11-25"
   },
