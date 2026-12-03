@@ -824,6 +824,114 @@ const galeria = [
     legenda: "Ação dos agentes de saúde na escola",
     categoria: "Oficina",
     data: "2026-09-03"
+  },
+  {
+    arquivo: "img/galeria/foto-21.jpg",
+    legenda: "Desembarque da delegação da Escola Estadual Carlos de Castro Brasil em Corumbá-MS, a caminho de Brasília para a I Mostra Nacional do Fortalece PSE.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-23"
+  },
+  {
+    arquivo: "img/galeria/foto-22.jpg",
+    legenda: "Estudantes e educadores no III Seminário Nacional do Programa Saúde na Escola, durante a programação da Mostra Nacional em Brasília.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-23.jpg",
+    legenda: "Visita aos totens interativos da Mostra Nacional, com destaque para as produções das escolas participantes do Fortalece PSE.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-24.jpg",
+    legenda: "Participação na oficina da Carta Juvenil, com estudantes construindo coletivamente propostas de promoção da saúde para as escolas do país.",
+    categoria: "Oficina",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-25.jpg",
+    legenda: "Placa de Homenagem de Reconhecimento da 1ª Mostra Nacional Fortalece PSE à Escola Estadual Carlos de Castro Brasil, pelo protagonismo em projetos de promoção da saúde, ciência, cultura e cidadania.",
+    categoria: "Premiação",
+    data: "2026-11-25"
+  },
+  {
+    arquivo: "img/galeria/foto-26.jpg",
+    legenda: "Cerimônia de premiação da I Mostra Nacional do Fortalece PSE: o projeto Infosaúde Jovem CCB reconhecido como experiência exitosa da Região Centro-Oeste.",
+    categoria: "Premiação",
+    data: "2026-11-25"
+  },
+  {
+    arquivo: "img/galeria/foto-27.jpg",
+    legenda: "Gustavo Adorno e Maria do Carmo Ferreira Ambrósio, representantes do projeto Infosaúde Jovem CCB, com o crachá da Mostra Nacional e a placa de reconhecimento do Fortalece PSE.",
+    categoria: "Premiação",
+    data: "2026-11-25"
+  },
+  {
+    arquivo: "img/galeria/foto-28.jpg",
+    legenda: "Estudantes de todas as regiões do Brasil reunidos na I Mostra Nacional do Fortalece PSE, protagonizando a construção de escolas mais saudáveis e participativas.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-29.jpg",
+    legenda: "Gustavo Adorno, representante estudantil do Infosaúde Jovem CCB, com o crachá do III Seminário Nacional do Programa Saúde na Escola.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-30.jpg",
+    legenda: "Encontro de educadores e equipes escolares de diferentes estados durante a Mostra Nacional, com as bandeiras das escolas participantes do Fortalece PSE.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-31.jpg",
+    legenda: "Registro de equipe no plenário do Seminário Nacional do PSE, durante as atividades da programação em Brasília.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-32.jpg",
+    legenda: "Delegação da Escola Estadual Carlos de Castro Brasil reunida no auditório do evento, acompanhando as apresentações da Mostra Nacional.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-33.jpg",
+    legenda: "Gustavo e as professoras do projeto diante do painel do III Seminário Nacional do Programa Saúde na Escola, representando Corumbá-MS.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-34.jpg",
+    legenda: "Plenário lotado durante a apresentação das experiências na I Mostra Nacional do Fortalece PSE, em Brasília.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-35.jpg",
+    legenda: "Visita noturna à Esplanada dos Ministérios: a delegação de Corumbá em frente ao Palácio Itamaraty durante a Mostra Nacional.",
+    categoria: "Mostra Nacional",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-36.jpg",
+    legenda: "Apresentação do projeto Infosaúde Jovem CCB diante da banca avaliadora da I Mostra Nacional do Fortalece PSE, com o slide da Escola Estadual Carlos de Castro Brasil ao fundo.",
+    categoria: "Apresentação",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-37.jpg",
+    legenda: "Apresentação do projeto Infosaúde Jovem CCB diante da banca avaliadora da I Mostra Nacional do Fortalece PSE, destacando o site do projeto e o protótipo de aplicativo de acesso aos serviços de saúde.",
+    categoria: "Apresentação",
+    data: "2026-11-24"
+  },
+  {
+    arquivo: "img/galeria/foto-38.jpg",
+    legenda: "Gustavo Adorno apresenta o Infosaúde Jovem CCB durante a etapa classificatória da I Mostra Nacional do Fortalece PSE, com o slide da Escola Estadual Carlos de Castro Brasil ao fundo.",
+    categoria: "Apresentação",
+    data: "2026-11-24"
   }
 ];
 
